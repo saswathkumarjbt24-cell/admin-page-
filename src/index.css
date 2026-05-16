@@ -1,0 +1,50 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --purple: #6c47ff;
+  --purple-dim: rgba(108, 71, 255, 0.1);
+  --purple-glow: rgba(108, 71, 255, 0.3);
+  --bg: #f0f2f8;
+  --white: #fff;
+  --border: #e5e4eb;
+  --text: #1a1a2e;
+  --text2: #6b7280;
+  --text3: #9ca3af;
+  --green: #10b981;
+  --red: #ef4444;
+  --gold: #f59e0b;
+  --blue: #3b82f6;
+  --font-head: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body.dark-mode {
+  --bg: #13111e;
+  --white: #1e1b2e;
+  --border: #2d2a40;
+  --text: #f1f0ff;
+  --text2: #a09ab8;
+  --text3: #5c576e;
+}
+
+html,
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.3s, color 0.3s;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
